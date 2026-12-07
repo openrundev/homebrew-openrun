@@ -5,23 +5,23 @@
 class Openrun < Formula
   desc ""
   homepage "https://openrun.dev"
-  version "1.2612.40"
+  version "1.2612.70"
   license "Apache-2.0"
 
   depends_on "mkcert"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/openrundev/openrun/releases/download/v1.2612.40/openrun-v1.2612.40-darwin-amd64.tar.gz"
-      sha256 "bcc4d492619dbf51075ff62c341b4ad5504cbe339e0f57bbd19d323a3c2764e6"
+      url "https://github.com/openrundev/openrun/releases/download/v1.2612.70/openrun-v1.2612.70-darwin-amd64.tar.gz"
+      sha256 "9d5efcb17106bcfe9eafcec99adf094de716a04dfde063cfd5ba2b661a239692"
 
       def install
         bin.install "openrun"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/openrundev/openrun/releases/download/v1.2612.40/openrun-v1.2612.40-darwin-arm64.tar.gz"
-      sha256 "c8e788774a2a7ef02a747caafa7f029ba09d4fceecdb6391e5cf3662978fab8e"
+      url "https://github.com/openrundev/openrun/releases/download/v1.2612.70/openrun-v1.2612.70-darwin-arm64.tar.gz"
+      sha256 "b2085c166769a30c244525fc7a55f60e42836939f2079cf102f2f966eaff3e24"
 
       def install
         bin.install "openrun"
@@ -31,15 +31,15 @@ class Openrun < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/openrundev/openrun/releases/download/v1.2612.40/openrun-v1.2612.40-linux-amd64.tar.gz"
-      sha256 "5fbec2eea19c665ea72f233aa65330821cc3890193fbc99e0bd5374041feb670"
+      url "https://github.com/openrundev/openrun/releases/download/v1.2612.70/openrun-v1.2612.70-linux-amd64.tar.gz"
+      sha256 "14811624fb4eb2a8b072715260c36e20d5c481f769b7ca75778f66b0632db60d"
       def install
         bin.install "openrun"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/openrundev/openrun/releases/download/v1.2612.40/openrun-v1.2612.40-linux-arm64.tar.gz"
-      sha256 "6dcccc966685448a7e86c03faa43bfbe770db64f5890bbe496c24c191eac3efe"
+      url "https://github.com/openrundev/openrun/releases/download/v1.2612.70/openrun-v1.2612.70-linux-arm64.tar.gz"
+      sha256 "11a84991d7dd087e188e0cc2b6e880992c8f41e51188c43d9224b25933816ca5"
       def install
         bin.install "openrun"
       end
